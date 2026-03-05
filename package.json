@@ -1,0 +1,14 @@
+{
+  "name": "railway-sheets-sync",
+  "version": "1.0.0",
+  "description": "Sincroniza dados do MySQL Railway com Google Sheets a cada 15 minutos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "googleapis": "^128.0.0",
+    "node-cron": "^3.0.3"
+  }
+}
