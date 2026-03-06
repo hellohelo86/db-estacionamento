@@ -162,7 +162,7 @@ async function sync() {
     console.log("🔄 Sincronizando dados...");
     const data = await fetchData();
     await updateSheets(data);
-  } } catch (err) {
+  } catch (err) {
     console.error("❌ Erro na sincronização:", err.message);
     console.error("🔍 Detalhes:", JSON.stringify(err, null, 2));
     console.error("📍 Stack:", err.stack);
