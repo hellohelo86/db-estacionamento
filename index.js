@@ -166,6 +166,7 @@ async function sync() {
     console.error("❌ Erro na sincronização:", err.message);
     console.error("🔍 Detalhes:", JSON.stringify(err, null, 2));
     console.error("📍 Stack:", err.stack);
+  }
 }
 
 // Roda imediatamente ao iniciar
